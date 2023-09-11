@@ -20,5 +20,5 @@ In this lab, we did things like create our own domain, create users within this 
 When creating a second account, the non ADM one, I was met with the issue of there already being a kalvinzachhuber already, but Hadley Balmes helped me with it by renaming my ADMIN account and putting in a (adm) on the end resolved this issue. 
 Another thing I encoutered was in attempting to put my WKS01 workstation on my domain, I wasn't able to just enter kalvin. It worked when I entered kalvin.local however. 
 
-Ov
+
 
