@@ -4,3 +4,4 @@
 
 [Lab 03, Linux Lab](https://github.com/kalvin-zachhuber/Fall2023/wiki/Lab-03,-Linux-Lab)
 
+[Lab 04, Linux File Permissions] (https://github.com/kalvin-zachhuber/Fall2023/wiki/Lab-04,-Linux-File-Permissions)
